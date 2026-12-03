@@ -25,7 +25,10 @@ const esquemaLead = z.object({
   observacoes: opcional(z.string().max(5000)),
 })
 
-type FormularioLead = z.infer<typeof esquemaLead>
+// O preprocess faz a entrada do formulário (texto, vazio) diferente da saída
+// validada (número, ausente): o useForm precisa dos dois tipos.
+type EntradaLead = z.input<typeof esquemaLead>
+type FormularioLead = z.output<typeof esquemaLead>
 
 function FichaNova({ aoFechar }: { aoFechar: () => void }) {
   const criarLead = useCriarLead()
@@ -33,7 +36,7 @@ function FichaNova({ aoFechar }: { aoFechar: () => void }) {
     register,
     handleSubmit,
     formState: { errors },
-  } = useForm<FormularioLead>({ resolver: zodResolver(esquemaLead) })
+  } = useForm<EntradaLead, unknown, FormularioLead>({ resolver: zodResolver(esquemaLead) })
 
   const enviar = async (dados: FormularioLead) => {
     await criarLead.mutateAsync(dados)
