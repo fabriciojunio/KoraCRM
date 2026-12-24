@@ -8,7 +8,23 @@ import {
   primeiroNome,
   iniciais,
   plural,
+  porcentagem,
 } from '../formato'
+
+describe('porcentagem', () => {
+  it('usa vírgula como separador decimal', () => {
+    expect(porcentagem(11.1)).toBe('11,1%')
+  })
+
+  it('arredonda para uma casa e não mostra casa vazia', () => {
+    expect(porcentagem(33.3333)).toBe('33,3%')
+    expect(porcentagem(50)).toBe('50%')
+  })
+
+  it('trata ausência de valor como zero', () => {
+    expect(porcentagem(null)).toBe('0%')
+  })
+})
 
 // O Intl separa o "R$" do número com espaço inquebrável, que parece igual ao
 // espaço comum e não é. Comparar com igualdade exata deixa o teste falhando
