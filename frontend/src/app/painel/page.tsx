@@ -2,7 +2,7 @@ import { useQuery } from '@tanstack/react-query'
 import { api } from '../../lib/api'
 import { isDemo, DEMO_METRICAS, DEMO_ATIVIDADES } from '../../lib/demoData'
 import { GUIAS } from '../../lib/estagios'
-import { moeda, data, plural } from '../../lib/formato'
+import { moeda, data, plural, porcentagem } from '../../lib/formato'
 import Painel from '../../components/ui/Painel'
 import { Carregando } from '../../components/ui/Estados'
 import type { MetricasDashboard } from '../../types'
@@ -82,7 +82,7 @@ export default function PaginaPainel() {
         />
         <Numero
           rotulo="Conversão"
-          valor={`${metricas.taxa_conversao}%`}
+          valor={porcentagem(metricas.taxa_conversao)}
           nota={plural(metricas.leads_ganhos, 'ganho', 'ganhos')}
         />
         <Numero rotulo="Perdidos" valor={metricas.leads_perdidos} />

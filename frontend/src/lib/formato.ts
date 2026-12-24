@@ -31,8 +31,11 @@ function paraData(iso: string): Date {
   return new Date(iso)
 }
 
+const decimal = new Intl.NumberFormat('pt-BR', { maximumFractionDigits: 1 })
+
 export const moeda = (valor?: number | null) => real.format(valor ?? 0)
 export const moedaCompacta = (valor?: number | null) => realCompacto.format(valor ?? 0)
+export const porcentagem = (valor?: number | null) => `${decimal.format(valor ?? 0)}%`
 
 export const data = (iso?: string | null) => (iso ? dia.format(paraData(iso)) : '—')
 export const dataCurta = (iso?: string | null) => (iso ? diaCurto.format(paraData(iso)) : '—')
