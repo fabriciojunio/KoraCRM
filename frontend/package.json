@@ -50,7 +50,7 @@
     "eslint": "^8.57.0",
     "eslint-plugin-react-hooks": "^4.6.2",
     "eslint-plugin-react-refresh": "^0.4.7",
-    "jsdom": "^24.1.0",
+    "jsdom": "^31.3.0",
     "msw": "^2.3.1",
     "postcss": "^8.4.38",
     "tailwindcss": "^4.3.3",
@@ -60,7 +60,7 @@
   },
   "overrides": {
     "@typescript-eslint/typescript-estree": {
-      "minimatch": "11.0.8"
+      "minimatch": "^11.0.10"
     }
   }
 }
