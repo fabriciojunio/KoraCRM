@@ -111,7 +111,7 @@ export default function Layout() {
       <footer className="border-t border-borda">
         <div className="mx-auto max-w-[1180px] px-4 py-4 flex flex-wrap gap-x-4 gap-y-1 justify-between etiqueta">
           <span>KoraCRM · Gestão comercial</span>
-          <span>Laravel 11 · React 18</span>
+          <span>Laravel 12 · React 18</span>
         </div>
       </footer>
     </div>

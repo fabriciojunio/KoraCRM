@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/fabriciojunio/KoraCRM/actions/workflows/ci.yml/badge.svg)](https://github.com/fabriciojunio/KoraCRM/actions/workflows/ci.yml)
 [![PHP](https://img.shields.io/badge/PHP-8.2-777BB4?logo=php&logoColor=white)](https://php.net)
-[![Laravel](https://img.shields.io/badge/Laravel-11-FF2D20?logo=laravel&logoColor=white)](https://laravel.com)
+[![Laravel](https://img.shields.io/badge/Laravel-12-FF2D20?logo=laravel&logoColor=white)](https://laravel.com)
 [![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)](https://react.dev)
 [![Licença](https://img.shields.io/badge/licença-MIT-black)](LICENSE)
 
@@ -36,7 +36,7 @@ para o funil.
 
 | Camada | O quê |
 | --- | --- |
-| **API** | PHP 8.2 · Laravel 11 · Sanctum · Eloquent |
+| **API** | PHP 8.2 · Laravel 12 · Sanctum · Eloquent |
 | **Banco e cache** | MySQL 8 · Redis 7 (cache e fila) |
 | **Interface** | React 18 · TypeScript 5 · Vite 5 · Tailwind 3 · React Query |
 | **Testes** | Pest · Vitest · Playwright · PHPStan/Larastan · Pint · ESLint |
