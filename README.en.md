@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/fabriciojunio/KoraCRM/actions/workflows/ci.yml/badge.svg)](https://github.com/fabriciojunio/KoraCRM/actions/workflows/ci.yml)
 [![PHP](https://img.shields.io/badge/PHP-8.2-777BB4?logo=php&logoColor=white)](https://php.net)
-[![Laravel](https://img.shields.io/badge/Laravel-11-FF2D20?logo=laravel&logoColor=white)](https://laravel.com)
+[![Laravel](https://img.shields.io/badge/Laravel-12-FF2D20?logo=laravel&logoColor=white)](https://laravel.com)
 [![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)](https://react.dev)
 [![License](https://img.shields.io/badge/license-MIT-black)](LICENSE)
 
@@ -38,7 +38,7 @@ back into the funnel.
 
 ## Stack
 
-PHP 8.2 with Laravel 11 and Sanctum, MySQL 8, Redis 7, React 18 with
+PHP 8.2 with Laravel 12 and Sanctum, MySQL 8, Redis 7, React 18 with
 TypeScript, Vite and Tailwind. Tests with Pest, Vitest and Playwright; static
 analysis with PHPStan and Larastan. Docker, Kubernetes manifests, S3 for
 attachments.
